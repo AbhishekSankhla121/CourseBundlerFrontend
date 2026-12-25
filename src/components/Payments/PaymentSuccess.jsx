@@ -6,7 +6,7 @@ import {
   Text,
   Button,
 } from '@chakra-ui/react';
-import React from 'react';
+
 import { RiCheckboxCircleFill } from 'react-icons/ri';
 import { Link, useSearchParams } from 'react-router-dom';
 
