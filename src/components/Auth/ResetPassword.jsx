@@ -22,12 +22,13 @@ const ResetPassword = () => {
       dispatch({ type: 'clearError' });
       navigate('/login');
     }
+
     if (message) {
       toast.success(message);
       dispatch({ type: 'clearMessage' });
       navigate('/login');
     }
-  }, [dispatch, message, error]);
+  }, [dispatch, message, error, navigate]);
 
   return (
     <>
