@@ -4,7 +4,6 @@ import {
   Heading,
   VStack,
   Text,
-  Center,
   Button,
 } from '@chakra-ui/react';
 import React from 'react';
