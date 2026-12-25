@@ -17,4 +17,4 @@ const store = configureStore({
 });
 
 export default store
-export const server = "https://coursebundler-backend-bj6f.onrender.com/api/v1"
+export const server = "https://course-bundler-backend-nu.vercel.app/api/v1"
