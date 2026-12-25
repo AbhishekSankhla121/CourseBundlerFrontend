@@ -35,11 +35,7 @@ import Loader from './components/layout/Loader/Loader';
 // components import end here
 
 function App() {
-  useEffect(() => {
-    const blockContextMenu = e => e.preventDefault();
-    window.addEventListener('contextmenu', blockContextMenu);
-    return () => window.removeEventListener('contextmenu', blockContextMenu);
-  }, []);
+
 
   const { isAuthenticated, user, message, error, loading } = useSelector(
     state => state.user
