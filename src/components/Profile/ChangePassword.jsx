@@ -27,7 +27,7 @@ const ChangePassword = () => {
       dispatch({ type: 'clearMessage' });
       navigate('/profile');
     }
-  }, [dispatch, error, message]);
+  }, [dispatch, error, message,navigate]);
   return (
     <>
       <Container py={16} minH={'90vh'}>
